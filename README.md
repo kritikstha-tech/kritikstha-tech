@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there 👋, m passonate and eager to learn new stuff,
+## not perfect but will soon
 
 <!--
 **kritikstha-tech/kritikstha-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
